@@ -1,0 +1,100 @@
+.controls {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-family: 'DM Mono', monospace;
+}
+
+.hint {
+  font-size: 9px;
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 0.06em;
+}
+
+.input {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  color: var(--text);
+  padding: 9px 14px;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 100px;
+  outline: none;
+  font-family: 'DM Mono', monospace;
+  transition: border-color 0.15s;
+}
+
+.input:focus {
+  border-color: var(--gold);
+}
+
+.input:disabled {
+  opacity: 0.5;
+}
+
+.btn {
+  padding: 9px 20px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: 0.08em;
+  transition: all 0.15s;
+  align-self: flex-end;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.primary {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg);
+  font-weight: 500;
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+}
+
+.secondary {
+  background: transparent;
+  border-color: var(--border2);
+  color: var(--muted2);
+}
+
+.secondary:hover:not(:disabled) {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.danger {
+  background: transparent;
+  border-color: var(--border2);
+  color: #705545;
+}
+
+.danger:hover:not(:disabled) {
+  border-color: #a05a3a;
+  color: #c97850;
+}

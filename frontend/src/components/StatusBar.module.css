@@ -1,0 +1,31 @@
+.bar {
+  margin-top: 14px;
+  font-size: 13px;
+  padding: 11px 16px;
+  border-radius: 4px;
+  border: 1px solid;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  font-family: 'DM Mono', monospace;
+}
+
+.success {
+  background: #0d1a0d;
+  border-color: #2a5a2a;
+  color: #80c080;
+}
+
+.error {
+  background: var(--red-bg);
+  border-color: var(--red-border);
+  color: var(--red-text);
+}
+
+.info {
+  background: var(--info-bg);
+  border-color: var(--info-border);
+  color: var(--info-text);
+}

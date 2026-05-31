@@ -1,0 +1,119 @@
+.wrapper {
+  display: flex;
+  gap: 0;
+  margin-bottom: 4px;
+}
+
+.liftCol {
+  width: 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.liftLabel {
+  font-size: 9px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: center;
+  margin-bottom: 2px;
+  font-family: 'DM Mono', monospace;
+  display: block;
+}
+
+.liftCell {
+  height: 36px;
+  background: #0e0e15;
+  border: 1px solid #18161e;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #22202a;
+  flex-shrink: 0;
+}
+
+.floorsCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.floorRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.floorLabel {
+  width: 34px;
+  font-size: 10px;
+  color: var(--muted);
+  text-align: right;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+  font-family: 'DM Mono', monospace;
+}
+
+.roomsGrid {
+  display: flex;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+
+.room {
+  height: 36px;
+  flex: 1;
+  border-radius: 3px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.12s, border-color 0.12s;
+  min-width: 0;
+  cursor: default;
+}
+
+.roomNum {
+  font-size: 7.5px;
+  font-family: 'DM Mono', monospace;
+  opacity: 0.55;
+  line-height: 1;
+}
+
+.free {
+  background: var(--bg3);
+  border-color: var(--border);
+  color: #3a3530;
+}
+
+.occupied {
+  background: var(--purple-bg);
+  border-color: var(--purple-border);
+  color: var(--purple-text);
+}
+
+.booked {
+  background: var(--amber-bg);
+  border-color: var(--amber-border);
+  color: var(--amber-text);
+}
+
+.justBooked {
+  background: var(--green-bg);
+  border-color: var(--green);
+  color: var(--green-text);
+  animation: pop 0.35s ease-out;
+}
+
+@keyframes pop {
+  0%   { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
